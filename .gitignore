@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+bot.log
+paper_trades.csv
+state.json
+.DS_Store
